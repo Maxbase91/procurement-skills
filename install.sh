@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# procurement-skills | (c) 2026 Maximilian Ziermann. MIT licence.
+# Authorship fingerprint MZ-64fe8d5a2422c150 | See LICENSE and NOTICE.
 # install.sh — copy procurement skills into your Claude skills directory.
 #
 # Usage:

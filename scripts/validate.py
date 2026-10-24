@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# procurement-skills | (c) 2026 Maximilian Ziermann. MIT licence.
+# Authorship fingerprint MZ-64fe8d5a2422c150 | See LICENSE and NOTICE.
 """Static checks for the procurement skills repo.
 
 Checks, per skill folder (any top-level folder containing SKILL.md):
