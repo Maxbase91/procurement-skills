@@ -173,6 +173,8 @@ python3 scripts/validate.py      # frontmatter, name == folder, YAML, referenced
 ./scripts/test-install.sh        # installer modes, run in a temp dir
 ```
 
+`scripts/verify.sh` — runs the CI checks locally (needs `uv`, plus ShellCheck or Docker); runs automatically on `git push` (maintainer's pre-push hook).
+
 Maintainers publish a release by pushing a `v*` tag; see [INSTALL.md](INSTALL.md#for-maintainers-publishing-a-release).
 
 ## Documentation

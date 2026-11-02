@@ -1,9 +1,16 @@
 name: CI
 
+# Docs-only changes skip CI. Only root-level *.md is ignored: the skills themselves are Markdown and validated.
 on:
   push:
     branches: [main]
+    paths-ignore: ['*.md', 'docs/**', LICENSE, NOTICE]
   pull_request:
+    paths-ignore: ['*.md', 'docs/**', LICENSE, NOTICE]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
