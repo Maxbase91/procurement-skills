@@ -158,7 +158,7 @@ for SKILL in "${SKILLS[@]}"; do
     case "$MODE" in
       force)
         rm -rf "$DST"
-        cp -r "$SRC" "$DST"
+        cp -R "$SRC" "$DST"
         echo "  [OVERWRITE] $SKILL"
         OVERWRITTEN+=("$SKILL")
         ;;
@@ -173,7 +173,7 @@ for SKILL in "${SKILLS[@]}"; do
         case "$yn" in
           [Yy]*)
             rm -rf "$DST"
-            cp -r "$SRC" "$DST"
+            cp -R "$SRC" "$DST"
             echo "         → overwritten"
             OVERWRITTEN+=("$SKILL")
             ;;
@@ -185,7 +185,7 @@ for SKILL in "${SKILLS[@]}"; do
         ;;
     esac
   else
-    cp -r "$SRC" "$DST"
+    cp -R "$SRC" "$DST"
     echo "  [INSTALL] $SKILL"
     INSTALLED+=("$SKILL")
   fi
